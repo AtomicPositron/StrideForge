@@ -1,0 +1,351 @@
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Stack+Sans+Text:wght@200..700&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Stack Sans Text", sans-serif;
+  transition: all 0.4s;
+}
+
+body {
+  background: #152323;
+}
+
+header {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  padding: 20px;
+
+  flex-direction: column;
+}
+
+.icon {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.icon img {
+  margin-top: 30px;
+  width: 80px;
+}
+
+.image_box {
+  width: 100%;
+  height: 80vh;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  display: flex;
+}
+.header_h1 {
+  position: absolute;
+  font-family: "Newsreader", serif;
+  font-weight: 600;
+
+  font-size: 180px;
+  text-align: center;
+  
+  color: transparent;
+  -webkit-text-stroke: 2px wheat;
+
+}
+.header_h1:hover{
+    z-index: 1;
+      color: wheat;
+}
+.header_image {
+    
+  width: 560px;
+  display: block;
+  transform: rotate(-30deg);
+  position: absolute;
+}
+.header_image:hover{
+      transform: rotate(-31deg);
+}
+.bottom_side {
+  display: block;
+}
+.bottom_side button {
+  position: relative;
+  padding: 10px;
+  width: 200px;
+  font-size: 17px;
+  border-radius: 5px;
+  font-weight: 700;
+  background-color: transparent;
+  font-weight: 500;
+  border: 1px wheat solid;
+  text-align: left;
+  padding-left: 20px;
+  padding-right: 20px;
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  color: wheat;
+
+  justify-content: space-between;
+}
+.bottom_side button:hover{
+    background-color: wheat;
+    color: #152323;
+}
+.bottom_side button:hover svg path{
+   
+    stroke: #152323;
+}
+
+.shoes_container {
+  display: flex;
+  gap: 100px;
+  flex-direction: column;
+  margin-top: 150px;
+}
+.shoes_container h1 {
+  text-align: center;
+  color: wheat;
+  font-size: 60px;
+}
+.shoes {
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  height: fit-content;
+  gap: 20px;
+}
+.shoes img {
+    border-radius: 10px;
+  width: 400px;
+}
+
+.about_us {
+  padding: 150px;
+  display: flex;
+  padding-bottom: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  justify-items: top;
+gap: 10px;
+  justify-content: space-around;
+
+  flex-direction: row;
+}
+
+.about_us h1 {
+  font-size: 100px;
+  text-align: center;
+  display: block;
+  width: 300px;
+
+  color: wheat;
+  font-family: "Newsreader", serif;
+}
+.block {
+  background-color: wheat;
+  width: 400px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+
+    box-shadow: 0px 8px 20px black;
+
+
+  justify-content: center;
+  height: fit-content;
+  justify-items: center;
+  border-radius: 10px;
+}
+.trusted_by {
+  margin-top: 10px;
+}
+.trusted_by span {
+  font-size: small;
+  margin-bottom: 10px;
+}
+.faq{
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  height: fit-content;
+  gap: 100px;
+}
+.faq_header{
+      padding: 20;
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  height: fit-content;
+  
+}
+.faq h1{
+    margin-top: 200px;
+     text-align: center;
+  color: wheat;
+  font-size: 60px;
+  font-family: "Newsreader", serif;
+}
+.faq span{
+  font-weight: 900;
+     text-align: center;
+  color: wheat;
+  font-size: 60px;
+ 
+}
+
+.faq .list{
+    
+    border: 1px solid wheat;
+    width: 700px;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    border-radius: 5px;
+}
+.faq .list h2{
+    color: wheat;
+}
+.faq .list p{
+    color: wheat;
+    font-size: small;
+}
+.list_container{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+footer{
+    padding: 50px;
+}
+footer p{
+    text-align: center;
+    color: wheat;
+}
+
+
+@media (max-width: 940px) {
+      
+        .header_h1 {
+
+  font-size: 150px;
+
+}
+.header_image {
+  width: 300px;
+ 
+}
+.about_us{
+    padding: 30px;
+    margin-top: 200px;
+    gap: 50px;
+
+}
+.about_us h1{
+   font-size: 100px;
+   width: auto;
+}
+.shoes img {
+  width: 300px;
+}
+
+.faq h1{
+  
+  font-size: 60px;
+
+}
+.faq span{
+    margin-top: 20px;
+  
+  font-size: 60px;
+ 
+}
+
+.faq .list{
+    
+    border: 1px solid wheat;
+    width: 500px;
+    padding: 20px;
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    border-radius: 5px;
+}
+.faq .list h2{
+    color: wheat;
+}
+.faq .list p{
+    color: wheat;
+    font-size: small;
+}
+
+    }
+
+
+@media (max-width: 750px) {
+    
+        .header_h1 {
+  font-size: 100px;
+
+}
+.header_image {
+  width: 300px;
+ 
+}
+.about_us{
+    padding: 30px;
+    margin-top: 200px;
+    gap: 50px;
+
+}
+.about_us h1{
+   font-size: 100px;
+   width: auto;
+}
+.shoes img {
+  width: 300px;
+}
+
+.faq h1{
+  
+  font-size: 60px;
+
+}
+.faq span{
+    margin-top: 20px;
+  
+  font-size: 60px;
+ 
+}
+
+.faq .list{
+    
+    border: 1px solid wheat;
+    width: 300px;
+    padding: 20px;
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    border-radius: 5px;
+}
+.faq .list h2{
+    color: wheat;
+}
+.faq .list p{
+    color: wheat;
+    font-size: small;
+}
+
+    }
+
